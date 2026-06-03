@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HGD-MyPortoflio</title>
+
+    <link rel="stylesheet" href="./src/output.css">
+
+    <style>
+
+        img 
+        {
+            width: 100%;
+            height: auto;
+        }
+
+        button
+        {
+           cursor: pointer;
+        }
+
+        input
+        {
+            outline: none;
+        }
+
+        .pa
+        {
+            padding: 40px 80px;
+        }
+
+        .gg
+        {
+             background-color: rgba(5, 5, 5, 0.521); 
+            
+            /* 2. خاصية التغبيش الأساسية */
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px); /* لدعم متصفح Safari */
+            
+            /* 3. تحسينات جمالية إضافية (اختيارية) */
+            border-bottom: 1px solid rgba(56, 53, 53, 0.3); /* حدود سفلية خفيفة */
+            z-index: 1000;
+           
+        }
+
+        .hh
+        {
+            position: relative;
+            transition: color 0.3s ease;
+            &::after
+            {
+                content: "";
+                position: absolute;
+                left: 0;
+                bottom: -5px;
+                display: none;
+                width: 0;
+                height: 2px;
+                background-color: #7f06f0;
+                transition: width 0.3s ease;
+                transition:  0.3s ease;
+            }
+
+            &:hover::after
+            {
+                display: block;
+                width: 100%;
+            }
+        }
+
+        .fo
+        {
+            &:hover
+            {
+                .fh
+                {
+                    background-color: #7f06f0;
+                }
+            }
+        }
+
+        
+        .bl
+        {
+            display: block;
+        }
+
+        .hide
+        {
+            display: none;
+        }
+
+        .sh
+        {
+            box-shadow:0px 00px 30px 10px rgb(157, 11, 202), 0px 00px 40px 10px rgb(107, 5, 175);
+        }
+       
+
+    </style>
+
+</head>
+<body class="bg-[#02060e]">
+    
+    <header class="px-20 py-5 gg shadow shadow-purple-800 sticky top-0 left-0 ">
+
+        
+
+        <div class="flex items-center justify-between gap-5">
+           <div class="text-purple-300 font-bold italic text-3xl">H<span class="text-purple-700">GD</span></div>
+
+        <ul class="flex gap-5 font-bold text-xl duration-300 max-[930px]:hidden fj">
+            <li><a href="#home" class="text-white hover:text-purple-700 duration-300 hh">Home</a></li>
+            <li><a href="#about" class="text-white hover:text-purple-700 duration-300 hh">About</a></li>
+            <li><a href="#services" class="text-white hover:text-purple-700 duration-300 hh">Services</a></li>
+            <li><a href="#skills" class="text-white hover:text-purple-700 duration-300 hh">Skills</a></li>
+            <li><a href="#projects" class="text-white hover:text-purple-700 duration-300 hh">Projects</a></li>
+            <li><a href="#contact" class="text-white hover:text-purple-700 duration-300 hh">Contact</a></li>
+        </ul>
+
+        <div class="flex gap-5 items-center justify-center">
+            <p class="text-purple-700 text-2xl font-bold italic max-[450px]:hidden">MyPortfolio</p>
+
+            <div class="fo min-[930px]:hidden cursor-pointer">
+                <div class="w-8 h-1 rounded-2xl bg-white fh duration-200"></div>
+                <div class="w-8 h-1 rounded-2xl bg-white fh duration-400 my-1"></div>
+                <div class="w-8 h-1 rounded-2xl bg-white fh duration-600"></div>
+            </div>
+
+        </div>
+        </div>
+
+        <div class="jas hidden">
+            <ul class="flex flex-col items-center justify-center gap-5 font-bold text-xl duration-300">
+                <li class="text-white w-9 h-9 flex items-center justify-center cursor-pointer hover:text-purple-700 hover:border-purple-700 duration-300 border-2 border-white rounded-full" id="close-menu">X</li>
+                <li><a href="#home" class="text-white hover:text-purple-700 duration-300 hh">Home</a></li>
+                <li><a href="#about" class="text-white hover:text-purple-700 duration-300 hh">About</a></li>
+                <li><a href="#services" class="text-white hover:text-purple-700 duration-300 hh">Services</a></li>
+                <li><a href="#skills" class="text-white hover:text-purple-700 duration-300 hh">Skills</a></li>
+                <li><a href="#projects" class="text-white hover:text-purple-700 duration-300 hh">Projects</a></li>
+                <li><a href="#contact" class="text-white hover:text-purple-700 duration-300 hh">Contact</a></li>
+           </ul>
+        </div>
+
+        
+
+
+    </header>
+
+    <section class="pa flex items-center justify-between max-[1000px]:flex-col max-[1000px]:flex-col-reverse gap-y-10" id="home">
+
+        <div class="">
+         
+            <p class="text-white font-bold px-5 py-3 bg-purple-900 rounded-3xl w-fit mb-5">Available For New Projects</p>
+
+            <h1 class="text-5xl text-white font-bold">Hi there! I'm <span class=" text-purple-800">HAYAN.</span></h1>
+
+            <p class="text-3xl text-white font-bold my-5">I'm A Developer.</p>
+
+            <p class="text-xl text-white">If You Want To Build Amazing Websites, You're In The Right Place!</p>
+        
+        </div>
+
+        <div class="max-w-80 max-h-80 rounded-full border-2 sh overflow-hidden border-purple-900"><img src="./src/img/GATINHO HITLER !_.jpg" alt=""></div>
+
+
+
+    </section>
+
+    <section class="pa" id="about">
+        <h2 class="text-4xl text-purple-600 font-bold text-center">ABOUT ME</h2>
+        <div class="w-50 h-0.5 bg-purple-900 mx-auto mb-6 mt-3"></div>
+
+        <p class="text-xl text-white max-w-[700px] mx-auto rounded-lg p-5 shadow shadow-purple-700">I'm A Passionate Developer With A Strong Background In Front-End Development, Responsive Design, App Development, And Game Development. I Love Creating Engaging And User-Friendly Digital Experiences That Leave A Lasting Impression. With A Keen Eye For Detail And A Commitment To Excellence, I Strive To Deliver High-Quality Solutions That Meet The Needs Of My Clients And Users.</p>
+    </section>
+
+    <section class="pa" id="services">
+
+        <h2 class="text-4xl text-purple-600 font-bold text-center">WHAT I DO</h2>
+        <div class="w-50 h-0.5 bg-purple-900 mx-auto my-3"></div>
+
+        <div class="grid grid-cols-3 gap-10 mt-10 w-fit max-[1000px]:grid-cols-2 max-[650px]:grid-cols-1 max-[900px]:mx-auto">
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+                <h3 class="text-2xl text-purple-700 font-bold ">Front-End Development</h3>
+                <div class="w-20 h-0.5 bg-purple-500 my-3"></div>
+                <p class="font-bold max-w-[200px] text-white  mt-2">I Build Responsive And User-Friendly Websites Using The Latest Technologies.</p>
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+                <h3 class="text-2xl text-purple-700 font-bold ">Responsive Design</h3>
+                <div class="w-20 h-0.5 bg-purple-500 my-3"></div>
+                <p class="font-bold max-w-[200px] text-white  mt-2">I Create Websites That Look Great On All Devices, From Desktops To Mobile Phones.</p>
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+                <h3 class="text-2xl text-purple-700 font-bold ">App Development</h3>
+                <div class="w-20 h-0.5 bg-purple-500 my-3"></div>
+                <p class="font-bold max-w-[200px] text-white  mt-2">I Create Engaging And User-Friendly Desktop Applications.</p>
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+                <h3 class="text-2xl text-purple-700 font-bold ">Game Development</h3>
+                <div class="w-20 h-0.5 bg-purple-500 my-3"></div>
+                <p class="font-bold max-w-[200px] text-white  mt-2">I Create Immersive And Engaging Video Games For Various Platforms.</p>
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+    <section class="pa" id="skills">
+        
+        <h2 class="text-4xl text-purple-600 font-bold text-center">My Skills</h2>
+        
+        <div class="w-50 h-0.5 bg-purple-900 mx-auto my-3"></div>
+
+        <div class="my-10 grid grid-cols-3 gap-10 w-fit max-[1000px]:grid-cols-2 max-[650px]:grid-cols-1 max-[900px]:mx-auto">
+            
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-17 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/Html free icons designed by Freepik.jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">HTML</p>
+
+                <p class="text-white text-center mt-2">Proficient in creating semantic and accessible HTML structures.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-17 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/CSS3 - MI PORTAL.jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">CSS</p>
+
+                <p class="text-white text-center mt-2">Proficient in creating responsive and visually appealing CSS styles.</p>
+
+            </div>
+
+            <div class="max-w-[350px] overflow-hidden shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-25 h-25 mx-auto rounded-2xl overflow-hidden "><img class="-translate-y-10" src="./src/img/Informática constructiva.jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">JavaScript</p>
+
+                <p class="text-white text-center mt-2">Proficient in creating interactive and dynamic web applications.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-25 h-25 mx-auto rounded-2xl overflow-hidden"><img class="-translate-y-10" src="./src/img/تنزيل (2).jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">React</p>
+
+                <p class="text-white text-center mt-2">Proficient in building reusable components and managing state with React.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-17 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/Tailwind CSS Grid_ The Ultimate Cheat Sheet (2023).jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">TAILWIND CSS</p>
+
+                <p class="text-white text-center mt-2">Proficient in creating responsive and visually appealing CSS styles with Tailwind CSS.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-17 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/Fix OpenGL Error 1283 or 1280 (Invalid Enum) in Minecraft.jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">JAVA</p>
+
+                <p class="text-white text-center mt-2">Proficient in object-oriented programming and software development with Java.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-17 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/Informática constructiva.jpg" alt=""></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">HTML</p>
+
+                <p class="text-white text-center mt-2">Proficient in creating semantic and accessible HTML structures.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-17 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/rrrr.jpg" alt="sorry, no image available"></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">C#</p>
+
+                <p class="text-white text-center mt-2">Proficient in object-oriented programming, video game development, and software development with C#.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-17 h-18 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/Learning to Code from Home_ A Comprehensive Guide to Online Resources, Courses, and Programs - Tech2Geek.jpg" alt="sorry, no image available"></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">C++</p>
+
+                <p class="text-white text-center mt-2">Proficient in object-oriented programming, video game development, and software development with C++.</p>
+
+            </div>
+
+            <div class="max-w-[350px] shadow shadow-purple-700 rounded-lg p-5">
+
+                <div class="w-40 h-20 mx-auto rounded-2xl overflow-hidden"><img src="./src/img/eeeee.jpg" alt="sorry, no image available"></div>
+
+                <p class="text-purple-300 font-bold text-center mt-2 text-xl">UNITY</p>
+
+                <p class="text-white text-center mt-2">Proficient in creating 2D and 3D games and interactive experiences with Unity.</p>
+
+            </div>
+            
+
+        </div>
+
+    </section>
+
+    <section class="pa" id="projects">
+        <h2 class="text-4xl text-purple-600 font-bold text-center">My Projects</h2>
+        <div class="w-50 h-0.5 bg-purple-900 mx-auto my-3"></div>
+
+        <div class=" grid grid-cols-3 gap-10 mt-10 w-fit max-[1000px]:grid-cols-2 max-[650px]:grid-cols-1 max-[900px]:mx-auto">
+
+            
+            
+            <div class="max-w-[350px] shadow overflow-hidden shadow-purple-700 rounded-lg">
+
+                <div class="w-full h-50 -translate-y-6 rounded-lg overflow-hidden"><img src="./src/img/1.png" alt="Sorry The Image Didn`t Load"></div>
+
+                <div class="p-5">
+                    <p class="text-purple-50 font-bold">Project 1</p>
+
+                
+
+                    <p class="text-2xl text-purple-700 font-bold mt-5">NEXT AGENCY</p>
+                    <div class="w-40 h-0.5 bg-purple-900 mb-3 mt-1"></div>
+
+                    <p class="text-white mt-2 font-bold">A Modern Website For Next Agency,Showcasing Their Services,Portfolio,And Contact Info.</p>
+
+                </div>
+
+                <div class="flex flex-wrap p-5 gap-4 -mt-6 text-white">
+
+
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">html</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">css</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">tailwind</div>
+
+             </div>
+
+             <div class="p-5 w-fit mx-auto">
+                <button class="mr-2 bg-purple-600 duration-300 hover:bg-purple-700 hover:scale-105 text-white font-bold py-2 px-4 rounded"><a href="" target="_blank">View Project</a></button>
+                <button class=" border border-white duration-300 hover:bg-purple-700 hover:scale-105 text-white font-bold py-1.5 px-3.5 rounded max-[890px]:mt-4">View Code</button>
+             </div>
+
+                
+
+            </div>
+
+            <div class="max-w-[350px] overflow-hidden shadow shadow-purple-700 rounded-lg">
+
+                <div class="w-full h-50 -translate-y-6 rounded-lg overflow-hidden"><img src="src/img/2.png" alt="Sorry The Image Didn`t Load"></div>
+
+                <div class="p-5">
+                    <p class="text-purple-50 font-bold  mt- ">Project 2</p>
+
+                
+
+                    <p class="text-2xl text-purple-700 font-bold mt-5">HIRETAGE ACADEMY</p>
+                    <div class="max-w-60 h-0.5 bg-purple-900 mb-3 mt-1"></div>
+
+                    <p class="text-white mt-2 font-bold">A Modern And Responsive Website For A Digital Academy Dashboard.</p>
+
+                </div>
+
+                <div class="flex flex-wrap p-5 gap-4 text-white">
+
+
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">html</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">css</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">tailwind</div>
+                         <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">react</div>
+              </div>
+
+              <div class="p-5 w-fit mx-auto">
+                <button class="mr-2 bg-purple-600 duration-300 hover:bg-purple-700 hover:scale-105 text-white font-bold py-2 px-4 rounded"><a href="" target="_blank">View Project</a></button>
+                <button class=" border border-white duration-300 hover:bg-purple-700 hover:scale-105 text-white font-bold py-1.5 px-3.5 rounded max-[890px]:mt-4">View Code</button>
+             </div>
+
+                
+
+            </div>
+
+            <div class="max-w-[350px] overflow-hidden shadow shadow-purple-700 rounded-lg">
+
+                <div class="w-full h-50 -translate-y-6 rounded-lg overflow-hidden"><img  alt="Sorry The Image Didn`t Load"></div>
+
+                <div class="p-5">
+                    <p class="text-purple-50 font-bold">Project 3</p>
+
+                
+
+                    <p class="text-2xl text-purple-700 font-bold mt-5">MENTOR</p>
+                    <div class="max-w-30 h-0.5 bg-purple-900 mb-3 mt-1"></div>
+
+                    <p class="text-white mt-2 font-bold">A Modern And Responsive Website For A Digital Shop, Showcasing Their Services, Teamwork, And Contact Information.</p>
+
+                    <div class="flex flex-wrap gap-4 mt-4 text-white">
+
+
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">html</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">css</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">tailwind</div>
+                        <div class="px-3 py-1 border border-purple-800 rounded-2xl hover:bg-purple-600 duration-300">javascript</div>
+                    </div>
+
+                </div>
+
+                <div class="p-5 w-fit mx-auto">
+                <button class="mr-2 bg-purple-600 duration-300 hover:bg-purple-700 hover:scale-105 text-white font-bold py-2 px-4 rounded"><a href="" target="_blank">View Project</a></button>
+                <button class=" border border-white duration-300 hover:bg-purple-700 hover:scale-105 text-white font-bold py-1.5 px-3.5 rounded max-[890px]:mt-4">View Code</button>
+             </div>
+
+                
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="pa mt-15" id="contact">
+    
+        <h2 class="text-4xl text-purple-600 font-bold text-center">Contact Me</h2>
+        <div class="w-50 h-0.5 bg-purple-900 mx-auto mt-1 mb-3"></div>
+
+        <div class="grid grid-cols-2 gap-10 mt-10 w-fit max-[1000px]:grid-cols-1 mx-auto">
+
+            <form class="max-w-[500px] mx-auto mt-10 p-10 rounded-lg shadow shadow-purple-700 border-2 border-purple-800">
+
+                <div class="flex gap-5 max-[650px]:flex-col">
+
+                    <input class="w-full mb-5 border-2 border-purple-800 px-4 py-2 rounded-lg bg-[#1a1f2e] text-white" type="text" placeholder="Your Name" required>
+
+                   <input type="text" class="w-full mb-5 border-2 border-purple-800 px-4 py-2 rounded-lg bg-[#1a1f2e] text-white" placeholder="Your Subject" required>
+
+                </div>
+
+                <input class="w-full mb-5 border-2 border-purple-800 px-4 py-2 rounded-lg bg-[#1a1f2e] text-white" type="email" placeholder="Your Email" required>
+
+               <textarea class="w-full mb-5 border-2 border-purple-800 px-4 py-2 rounded-lg bg-[#1a1f2e] text-white" placeholder="Your Message" rows="5" required></textarea>
+
+                <button class="bg-purple-600 hover:bg-purple-700 duration-300 text-white font-bold py-2 px-4 rounded">Send Message</button>
+
+            </form>
+
+            <div class="p-8 max-w-[500px] mx-auto mt-10 rounded-lg shadow shadow-purple-700 border-2 border-purple-800">
+
+                <p class="font-bold text-white">I Am Always Available TO Discuss New Opportunities, Creative Ideas, And Potential Collaborations, If You Have Any Questions Or Would Like To Get In Touch With Me, Please Feel Free To Reach Out.</p>
+
+                <ul class="list-disc list-inside">
+                    <li class="text-white mt-5 font-bold">Front-End Development</li>
+                    <li class="text-white mt-2 font-bold">Desktop Applications</li>
+                    <li class="text-white mt-2 font-bold">Responsive Design</li>
+                </ul>
+
+                <p class="text-white text-[14px] font-bold mt-8"><span class="text-[18px]">Phone:</span>+00963938256301</p>
+                <p class="text-white text-[14px] font-bold mt-2"><span class="text-[18px]">Email:</span>hayan.gd.48@gmail.com</p>
+
+
+            </div>
+
+            
+        </div>
+
+        <div class="mt-10 mb-3 w-full h-px bg-purple-900"></div>
+
+             <div class="text-center text-white font-bold"><p class="">Thanks for visiting My Portfolio</p> © 2026 <span class="text-purple-800">HAYAN</span>. All rights reserved.</div>
+
+
+    </section>
+
+    <script>
+        const menuButton = document.querySelector('.fo');
+        const menu = document.querySelector('.jas');
+
+        menuButton.addEventListener('click', () => {
+
+            menu.style.display = "block";
+
+            ;
+        });
+
+        const closeButton = document.getElementById('close-menu');
+
+        closeButton.addEventListener('click', () => {
+            menu.style.display = "none";
+        });
+
+        if(window.innerWidth > 930)
+        {
+            menu.classList.add("hide");
+        }
+      
+
+    </script>
+
+</body>
+</html>
